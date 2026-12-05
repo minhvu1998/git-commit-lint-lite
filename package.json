@@ -1,0 +1,25 @@
+{
+  "name": "git-commit-lint-lite",
+  "version": "1.0.0",
+  "description": "A zero-dependency, lightweight CLI tool to enforce Conventional Commits standards in local Git workflows.",
+  "main": "bin/cli.js",
+  "bin": {
+    "commit-lint-lite": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js \"feat(core): add initial commit validation\""
+  },
+  "keywords": [
+    "git",
+    "commitlint",
+    "conventional-commits",
+    "cli",
+    "zero-dependency",
+    "developer-tools"
+  ],
+  "author": "minhvu1998",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
